@@ -560,3 +560,12 @@ p, li, blockquote, summary, dd { text-align: left; }
 .review .who small { margin-top: 4px; line-height: 1.5; }
 .review blockquote { margin: 0; }
 .review blockquote p:last-child { margin-bottom: 0; }
+
+/* Фотография на главном экране. */
+.portrait { align-self: start; }
+.portrait-circle { overflow: hidden; display: block; aspect-ratio: 854 / 1280; height: auto; padding: 0; }
+.portrait-circle img { display: block; width: 100%; height: auto; }
+@media (max-width: 600px) {
+  .portrait { max-width: 500px; margin: 0 auto; }
+  .portrait-circle { aspect-ratio: 2 / 3; height: auto; }
+}
