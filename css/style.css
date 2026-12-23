@@ -546,3 +546,17 @@ p, li, blockquote, summary, dd { text-align: left; }
   .disclosure-list details { padding: 0 16px; }
   .disclosure-title { font-size: 1rem; }
 }
+
+/* Шапка в одну строку на компьютере и текстовые отзывы. */
+@media (min-width: 861px) {
+  .site-header .bar { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; flex-wrap: nowrap; gap: 12px; align-items: center; }
+  .site-header .brand { grid-column: 1; grid-row: 1; }
+  .site-header .nav { grid-column: 2; grid-row: 1; width: 100%; min-width: 0; overflow-x: auto; scrollbar-width: thin; }
+  .site-header .nav ul { width: max-content; min-width: 100%; flex-wrap: nowrap; justify-content: center; gap: 5px; }
+  .site-header .nav a { white-space: nowrap; padding: 10px 8px; font-size: clamp(.72rem, .88vw, .85rem); }
+  .site-header .header-cta { grid-column: 3; grid-row: 1; margin: 0; white-space: nowrap; }
+}
+.review .who { margin: 0 0 14px; }
+.review .who small { margin-top: 4px; line-height: 1.5; }
+.review blockquote { margin: 0; }
+.review blockquote p:last-child { margin-bottom: 0; }
