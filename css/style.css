@@ -489,3 +489,19 @@ h1, h2, h3, p, li, blockquote, summary, dd { text-wrap: wrap; hyphens: none; -we
   .posts-grid { grid-template-rows: none; row-gap: 36px; }
   .post-card { display: block; grid-row: auto; }
 }
+
+/* Тексты и контакты из правок владелицы. */
+.hero > div, .card, .post-card, .audience-card, .foot > div { min-width: 0; }
+.hero h1 { font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.15; letter-spacing: -.025em; overflow-wrap: anywhere; }
+.hero-intro { font-size: 1rem; }
+.hero-intro .lead { font-size: 1.2rem; }
+.hero-location { color: var(--muted); font-size: .95rem; }
+.feedback-box { margin-top: 24px; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius); }
+.feedback-box summary { cursor: pointer; font-weight: 600; }
+.feedback-box p { margin-top: 14px; }
+.expenses-note { margin-top: 36px; padding: 24px; background: var(--card); border-radius: var(--radius); }
+.case-grid { margin-bottom: 32px; }
+.case-grid h3, .audience-card h3 { overflow-wrap: anywhere; }
+.foot { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) { .foot { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .foot { grid-template-columns: 1fr; } .hero h1 { font-size: 2rem; } }

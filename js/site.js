@@ -43,7 +43,7 @@
     }
   }
 
-  // Кнопка записи, закреплённая внизу на телефоне: прячется у формы и в подвале
+  // Кнопка записи, закрепленная внизу на телефоне: прячется у формы и в подвале
   var sticky = document.querySelector('.sticky-cta');
   if (sticky && 'IntersectionObserver' in window) {
     var blocked = 0;
