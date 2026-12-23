@@ -37,7 +37,7 @@
       var stepsIo = new IntersectionObserver(function (entries) {
         if (entries[0].isIntersecting) { stepsIo.disconnect(); play(); }
       }, { threshold: 0.4 });
-      stepsIo.observe(stepList);
+      stepsIo.observe(steps[0]);
     } else {
       play();
     }
