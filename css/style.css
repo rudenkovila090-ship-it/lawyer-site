@@ -489,3 +489,83 @@ h1, h2, h3, p, li, blockquote, summary, dd { text-wrap: wrap; hyphens: none; -we
   .posts-grid { grid-template-rows: none; row-gap: 36px; }
   .post-card { display: block; grid-row: auto; }
 }
+
+/* Тексты и контакты из правок владелицы. */
+.hero > div, .card, .post-card, .audience-card, .foot > div { min-width: 0; }
+.hero h1 { font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.15; letter-spacing: -.025em; overflow-wrap: anywhere; }
+.hero-intro { font-size: 1rem; }
+.hero-intro .lead { font-size: 1.2rem; }
+.hero-location { color: var(--muted); font-size: .95rem; }
+.feedback-box { margin-top: 24px; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius); }
+.feedback-box summary { cursor: pointer; font-weight: 600; }
+.feedback-box p { margin-top: 14px; }
+.expenses-note { margin-top: 36px; padding: 24px; background: var(--card); border-radius: var(--radius); }
+.case-grid { margin-bottom: 32px; }
+.case-grid h3, .audience-card h3 { overflow-wrap: anywhere; }
+.foot { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) { .foot { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .foot { grid-template-columns: 1fr; } .hero h1 { font-size: 2rem; } }
+
+/* Читаемая навигация, раскрывающиеся услуги и выровненные этапы. */
+html { zoom: 1; }
+h1, h2, h3 { font-weight: 600; line-height: 1.2; letter-spacing: -.02em; }
+h2 { font-size: clamp(1.8rem, 3vw, 2.6rem); }
+h3 { font-size: 1.2rem; }
+p, li, blockquote, summary, dd { text-align: left; }
+.btn, .btn:hover, .sticky-cta { font-family: Arial, sans-serif; font-weight: 700; font-size: .9rem; letter-spacing: .025em; }
+.site-header .brand { font-weight: 700; font-size: 1.65rem; }
+.site-header .nav a { font-size: .85rem; font-weight: 700; letter-spacing: 0; padding: 10px 12px; }
+.site-header .header-cta { font-size: .85rem; padding: 12px 18px; }
+@media (min-width: 861px) {
+  .site-header .bar { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+  .site-header .brand { order: 1; }
+  .site-header .header-cta { order: 2; margin-left: auto; }
+  .site-header .nav { order: 3; flex: 1 0 100%; overflow: visible; }
+  .site-header .nav ul { width: 100%; min-width: 0; flex-wrap: wrap; justify-content: flex-start; gap: 7px; }
+}
+.disclosure-list { display: grid; grid-template-columns: 1fr; gap: 10px; }
+.disclosure-list details { margin: 0; padding: 0 22px; border-radius: var(--radius); min-width: 0; }
+.disclosure-list summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 3px 18px; min-height: 74px; padding: 16px 0; }
+.disclosure-list summary::after { grid-column: 2; grid-row: 1 / 3; font-size: 1.5rem; }
+.disclosure-list .service-number { grid-column: 1; margin: 0; font-size: .72rem; font-weight: 700; }
+.disclosure-title { grid-column: 1; color: var(--ink); font-size: 1.12rem; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; }
+.disclosure-content { padding: 0 0 20px; }
+.disclosure-content p, .disclosure-content li { color: var(--ink); line-height: 1.65; }
+.disclosure-content ul { margin: 0 0 16px; padding-left: 1.25em; }
+.disclosure-content li + li { margin-top: 10px; }
+.disclosure-content p:last-child { margin: 0; }
+.disclosure-content a { font-weight: 700; }
+.steps li { min-width: 0; }
+.steps h3 { font-size: 1.15rem; font-weight: 700; }
+@media (min-width: 861px) {
+  .steps li { display: grid; grid-template-rows: 4.2em auto; align-content: start; }
+}
+@media (max-width: 600px) {
+  .site-header .nav a { font-size: .82rem; }
+  .site-header .brand { font-size: 1.5rem; }
+  .disclosure-list details { padding: 0 16px; }
+  .disclosure-title { font-size: 1rem; }
+}
+
+/* Шапка в одну строку на компьютере и текстовые отзывы. */
+@media (min-width: 861px) {
+  .site-header .bar { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; flex-wrap: nowrap; gap: 12px; align-items: center; }
+  .site-header .brand { grid-column: 1; grid-row: 1; }
+  .site-header .nav { grid-column: 2; grid-row: 1; width: 100%; min-width: 0; overflow-x: auto; scrollbar-width: thin; }
+  .site-header .nav ul { width: max-content; min-width: 100%; flex-wrap: nowrap; justify-content: center; gap: 5px; }
+  .site-header .nav a { white-space: nowrap; padding: 10px 8px; font-size: clamp(.72rem, .88vw, .85rem); }
+  .site-header .header-cta { grid-column: 3; grid-row: 1; margin: 0; white-space: nowrap; }
+}
+.review .who { margin: 0 0 14px; }
+.review .who small { margin-top: 4px; line-height: 1.5; }
+.review blockquote { margin: 0; }
+.review blockquote p:last-child { margin-bottom: 0; }
+
+/* Фотография на главном экране. */
+.portrait { align-self: start; }
+.portrait-circle { overflow: hidden; display: block; aspect-ratio: 854 / 1280; height: auto; padding: 0; }
+.portrait-circle img { display: block; width: 100%; height: auto; }
+@media (max-width: 600px) {
+  .portrait { max-width: 500px; margin: 0 auto; }
+  .portrait-circle { aspect-ratio: 2 / 3; height: auto; }
+}

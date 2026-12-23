@@ -37,13 +37,13 @@
       var stepsIo = new IntersectionObserver(function (entries) {
         if (entries[0].isIntersecting) { stepsIo.disconnect(); play(); }
       }, { threshold: 0.4 });
-      stepsIo.observe(stepList);
+      stepsIo.observe(steps[0]);
     } else {
       play();
     }
   }
 
-  // Кнопка записи, закреплённая внизу на телефоне: прячется у формы и в подвале
+  // Кнопка записи, закрепленная внизу на телефоне: прячется у формы и в подвале
   var sticky = document.querySelector('.sticky-cta');
   if (sticky && 'IntersectionObserver' in window) {
     var blocked = 0;
